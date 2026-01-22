@@ -1,0 +1,5 @@
+Python is a programming language.
+Flask is a micro web framework.
+FAISS is used for vector search.
+RAG stands for Retrieval Augmented Generation.
+Dhruv patel is the ceo of this chatbot

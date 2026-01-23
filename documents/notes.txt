@@ -1,5 +1,89 @@
-Python is a programming language.
-Flask is a micro web framework.
-FAISS is used for vector search.
+What is Python?
+
+Python is a high-level, interpreted programming language known for its simplicity and readability.
+It was created by Guido van Rossum and first released in 1991.
+Python supports multiple programming paradigms including procedural, object-oriented, and functional programming.
+It is widely used in web development, data science, artificial intelligence, machine learning, automation, and scripting.
+
+What is Flask?
+
+Flask is a lightweight micro web framework written in Python.
+It is used to build web applications quickly and easily.
+Flask does not require particular tools or libraries and gives developers flexibility in choosing components.
+It is commonly used for small to medium-sized web applications and REST APIs.
+
+What is RAG (Retrieval Augmented Generation)?
+
 RAG stands for Retrieval Augmented Generation.
-Dhruv patel is the ceo of this chatbot
+It is a technique that combines information retrieval with text generation.
+Instead of relying only on a language model’s memory, RAG retrieves relevant documents from a database and uses them as context before generating an answer.
+This approach improves accuracy and reduces hallucinations.
+
+What is RAG (Retrieval Augmented Generation)?
+
+RAG stands for Retrieval Augmented Generation.
+It is a technique that combines information retrieval with text generation.
+Instead of relying only on a language model’s memory, RAG retrieves relevant documents from a database and uses them as context before generating an answer.
+This approach improves accuracy and reduces hallucinations.
+
+What is FAISS?
+
+FAISS (Facebook AI Similarity Search) is a library used for efficient similarity search and clustering of dense vectors.
+It is commonly used in machine learning and AI applications to find the most relevant documents based on embeddings.
+FAISS allows fast searching even with large datasets.
+
+What is LangChain?
+
+LangChain is a framework designed to build applications using large language models.
+It helps in chaining together components such as prompt templates, vector stores, retrievers, and models.
+LangChain is widely used to implement RAG pipelines.
+
+What is a Vector Database?
+
+A vector database stores vector embeddings and allows similarity-based searches.
+Instead of exact keyword matching, vector databases find results based on semantic meaning.
+FAISS is an example of a vector database.
+
+How does a RAG Chatbot Work?
+
+1.User enters a question.
+2.The question is converted into embeddings.
+3.Relevant documents are retrieved from the vector database.
+4.Retrieved content is passed to the language model as context.
+5.The model generates an answer based only on that context.
+
+About This Project
+
+This RAG AI Chatbot is built using Python, Flask, FAISS, HuggingFace models, and LangChain concepts.
+It answers questions only from the provided documents and avoids hallucinated responses.
+If information is not found, the chatbot replies with:
+"Answer not found in documents."
+
+About This Project
+
+This RAG AI Chatbot is built using Python, Flask, FAISS, HuggingFace models, and LangChain concepts.
+It answers questions only from the provided documents and avoids hallucinated responses.
+If information is not found, the chatbot replies with:
+"Answer not found in documents."
+
+About Dhruv Patel
+
+Dhruv Patel is the creator of this RAG AI Chatbot project.
+He is learning artificial intelligence, Python development, and web technologies.
+This project is created for educational and portfolio purposes.
+
+Advantages of RAG Systems
+
+-More accurate answers
+-Reduced hallucinations
+-Easy knowledge updates
+-No need to retrain models
+-Works well with private data
+
+Advantages of RAG Systems
+
+-More accurate answers
+-Reduced hallucinations
+-Easy knowledge updates
+-No need to retrain models
+-Works well with private data

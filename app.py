@@ -23,10 +23,10 @@ db = FAISS.load_local(
 # ----------------------
 qa_pipeline = pipeline(
     "text2text-generation",
-    model="google/flan-t5-base",   # ✅ IMPORTANT
-    max_new_tokens=256,
-    temperature=0
+    model="google/flan-t5-small",
+    max_new_tokens=128
 )
+
 
 # ----------------------
 # Routes
